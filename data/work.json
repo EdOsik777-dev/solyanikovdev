@@ -4,7 +4,7 @@
     {
       "title": "SAGO VICTORIA × СПЕКТР",
       "status": "Live",
-      "meta": "Multi-page website · Interior design & renovation · Russian-language",
+      "meta": "Multi-page website + custom CMS · Interior design & renovation · Russian-language",
       "url": "https://saga-design.ru/",
       "button": "Open live site",
       "main": {
@@ -29,11 +29,14 @@
           "alt": "Built projects section"
         }
       ],
-      "description": "A joint website for an interior designer and a renovation crew, so clients see one team, from the first sketch to the finished room.",
+      "description": "A joint website for an interior designer and a renovation crew: a multi-page site and a project portfolio in one place, so clients see one team, from the first sketch to the finished room. A custom admin panel lets the owners publish new projects themselves, without touching the code. Delivered turnkey: domain, hosting and SSL set up and handed over to the client.",
       "bullets": [
         "Home, design projects and built-projects pages with photo and video galleries",
         "Services with prices, step-by-step process and FAQ",
-        "Lead form and messenger links, responsive on phones"
+        "Call and Telegram buttons on every page, responsive on phones",
+        "Custom CMS: the owners add projects, upload photos and videos, pick covers and order, no code needed",
+        "Security-checked admin: hashed password, brute-force lockout, GPS data stripped from uploaded photos",
+        "Turnkey delivery: domain, hosting and SSL set up and handed over to the client"
       ]
     }
   ]
