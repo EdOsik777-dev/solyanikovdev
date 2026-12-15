@@ -1,0 +1,40 @@
+{
+  "note": "One live project so far. More work is on the way.",
+  "cases": [
+    {
+      "status": "Live",
+      "title": "SAGO VICTORIA × СПЕКТР",
+      "meta": "Multi-page website · Interior design & renovation · Russian-language",
+      "url": "https://saga-design.ru/",
+      "button": "Open live site",
+      "main": {
+        "image": "/images/work/saga-home.webp",
+        "caption": "Home page",
+        "alt": "SAGO VICTORIA × СПЕКТР website: home screen"
+      },
+      "shots": [
+        {
+          "image": "/images/work/saga-services.webp",
+          "caption": "Services & pricing",
+          "alt": "Services section"
+        },
+        {
+          "image": "/images/work/saga-design-projects.webp",
+          "caption": "Design projects",
+          "alt": "Design projects section"
+        },
+        {
+          "image": "/images/work/saga-built-projects.webp",
+          "caption": "Built projects",
+          "alt": "Built projects section"
+        }
+      ],
+      "description": "A joint website for an interior designer and a renovation crew, so clients see one team, from the first sketch to the finished room.",
+      "bullets": [
+        "Home, design projects and built-projects pages with photo and video galleries",
+        "Services with prices, step-by-step process and FAQ",
+        "Lead form and messenger links, responsive on phones"
+      ]
+    }
+  ]
+}
